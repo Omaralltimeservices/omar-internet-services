@@ -2,3 +2,127 @@
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6}.topbar{background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;padding:14px 6%;gap:20px}.brand{font-weight:900;letter-spacing:.7px}.brand span{color:var(--yellow)}.top-contact{color:#fff;text-decoration:none;font-weight:700}.hero{background:#fff;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px;padding:70px 7%;min-height:560px}.eyebrow{font-size:.78rem;font-weight:900;letter-spacing:1.5px;color:var(--blue);margin:0 0 8px}.hero h1{font-size:clamp(2.4rem,5vw,4.5rem);line-height:1.05;margin:0 0 20px;color:var(--navy)}.lead{font-size:1.15rem;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin:28px 0 12px}.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:13px 20px;font-weight:800;border:2px solid transparent;transition:.2s transform,.2s opacity}.btn:hover{transform:translateY(-2px);opacity:.93}.primary{background:var(--blue);color:#fff}.secondary{background:#fff;color:var(--navy);border-color:#d6dde7}.light{background:#fff;color:var(--navy)}.hero-note{font-size:.9rem;color:var(--muted)}.hero-art img{display:block;width:100%;max-height:420px;object-fit:contain;border-radius:var(--radius);box-shadow:var(--shadow)}.section{padding:70px 7%;max-width:1250px;margin:auto}.section-heading{text-align:center;max-width:760px;margin:0 auto 35px}.section-heading h2,.offer h2,.social-box h2{font-size:clamp(1.8rem,3vw,2.7rem);line-height:1.15;margin:0 0 12px;color:var(--navy)}.section-heading p{color:var(--muted)}.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.card{background:#fff;padding:24px;border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid #e7ebf1}.icon{width:48px;height:48px;display:grid;place-items:center;background:#eef5fb;color:var(--blue);border-radius:14px;font-weight:900;font-size:.9rem}.card h3{margin:16px 0 7px}.card p{color:var(--muted);font-size:.94rem;min-height:70px}.card span{font-weight:800;color:var(--blue);font-size:.9rem}.offer{background:var(--navy);color:#fff;padding:42px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px}.offer h2{color:#fff}.offer p{color:#dce5f1}.offer .eyebrow{color:var(--yellow)}.why{background:#fff}.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.benefits>div{padding:24px;border:1px solid #e3e8ef;border-radius:var(--radius)}.benefits strong{color:var(--navy);font-size:1.05rem}.benefits p{color:var(--muted);margin-bottom:0}.feedback-card{max-width:720px;margin:auto;text-align:center;background:#fff;padding:35px;border-radius:var(--radius);box-shadow:var(--shadow)}.quote{font-size:4rem;line-height:.8;color:var(--yellow);font-weight:900}.feedback-card p{color:var(--muted);font-size:1.05rem}.social{padding-top:20px}.social-box{background:#fff;border:1px solid #e4e9f0;border-radius:var(--radius);padding:32px;display:flex;justify-content:space-between;align-items:center;gap:25px}.social-box h2{margin-bottom:6px}.social-box p{color:var(--muted);margin:0}.facebook{background:#1877f2;color:#fff}.contact-box{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.contact-box>div{background:#fff;padding:25px;border-radius:var(--radius);box-shadow:var(--shadow);text-align:center}.contact-box span{display:block;font-size:.75rem;letter-spacing:1px;font-weight:900;color:var(--muted);margin-bottom:6px}.contact-box a{font-size:1.1rem;font-weight:800;color:var(--blue);text-decoration:none}.floating-whatsapp{position:fixed;right:22px;bottom:22px;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#25d366;color:#fff;text-decoration:none;font-size:1.7rem;box-shadow:0 8px 25px rgba(0,0,0,.2);z-index:20}footer{background:#07172c;color:#cbd5e1;text-align:center;padding:35px 7%}footer strong{color:#fff}footer p{margin:7px 0 12px}
 @media(max-width:950px){.hero{grid-template-columns:1fr;padding-top:50px}.cards{grid-template-columns:repeat(2,1fr)}.benefits{grid-template-columns:repeat(2,1fr)}.offer,.social-box{flex-direction:column;align-items:flex-start}.contact-box{grid-template-columns:1fr}}
 @media(max-width:600px){.topbar{padding:12px 5%;flex-direction:column;align-items:flex-start;gap:5px}.top-contact{font-size:.9rem}.hero,.section{padding-left:5%;padding-right:5%}.hero{padding-top:40px;min-height:auto}.hero-art{order:-1}.cards,.benefits{grid-template-columns:1fr}.card p{min-height:auto}.offer{padding:35px 5%}.social-box{padding:25px}.floating-whatsapp{right:16px;bottom:16px}}
+
+/* OMAR MOBILITY & DELIVERY */
+.omar-section {
+  background: linear-gradient(135deg, #211207, #583516, #2b190c);
+  color: #fff;
+  padding: 65px 7%;
+  text-align: center;
+  border-top: 5px solid #d5a342;
+  border-bottom: 5px solid #d5a342;
+}
+
+.omar-content {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.omar-label {
+  color: #f3c66b;
+  font-weight: 900;
+  letter-spacing: 2px;
+  font-size: .8rem;
+}
+
+.omar-content h2 {
+  color: #f5c65e;
+  font-size: clamp(3rem, 8vw, 5.5rem);
+  line-height: 1;
+  margin: 10px 0 0;
+  font-weight: 900;
+  text-shadow: 2px 4px 12px #000;
+}
+
+.omar-content h3 {
+  font-size: clamp(1.4rem, 4vw, 2.5rem);
+  margin: 8px 0;
+  letter-spacing: 2px;
+}
+
+.omar-tagline {
+  color: #f5c65e;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+.omar-intro {
+  max-width: 700px;
+  margin: 20px auto 35px;
+  color: #eee1cf;
+}
+
+.omar-services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 30px 0;
+}
+
+.omar-services > div {
+  background: rgba(255,255,255,.08);
+  border: 1px solid #a77a35;
+  border-radius: 16px;
+  padding: 25px 18px;
+}
+
+.omar-services span {
+  font-size: 2.2rem;
+}
+
+.omar-services h4 {
+  color: #f5c65e;
+  margin: 12px 0 6px;
+  font-size: 1.1rem;
+}
+
+.omar-services p {
+  color: #eee1cf;
+  font-size: .93rem;
+}
+
+.omar-promise {
+  color: #f5c65e;
+  font-weight: 900;
+  letter-spacing: 3px;
+  margin: 30px 0 20px;
+}
+
+.omar-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.omar-buttons a {
+  padding: 14px 24px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 900;
+  transition: .2s;
+}
+
+.omar-buttons a:hover {
+  transform: translateY(-3px);
+}
+
+.omar-whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+
+.omar-call {
+  background: #e5b34f;
+  color: #241507;
+}
+
+@media(max-width:700px) {
+  .omar-services {
+    grid-template-columns: 1fr;
+  }
+
+  .omar-section {
+    padding: 45px 5%;
+  }
+}
