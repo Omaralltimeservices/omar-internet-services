@@ -4,79 +4,474 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="OMAR Mobility & Delivery. Passenger rides, parcel delivery, shopping and errands. Fast, safe and reliable.">
-  <meta name="theme-color" content="#321d0e">
+
+  <meta name="description" content="OMAR Mobility & Delivery. Passenger transport, parcel delivery, shopping and errands. Your Ride. Your Delivery. Our Priority.">
+
+  <meta name="theme-color" content="#24150f">
+
   <title>OMAR Mobility & Delivery | Fast • Safe • Reliable</title>
-  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    :root {
+      --brown: #24150f;
+      --brown-light: #3b2417;
+      --gold: #e6b94f;
+      --cream: #faf6eb;
+      --white: #ffffff;
+      --text: #33251d;
+      --muted: #74675e;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .mob-header {
+      background: var(--brown);
+      color: white;
+      padding: 18px 7%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .mob-brand {
+      font-size: 19px;
+      font-weight: 900;
+      letter-spacing: 1px;
+    }
+
+    .mob-brand span {
+      color: var(--gold);
+    }
+
+    .mob-header a {
+      color: var(--gold);
+      font-weight: bold;
+    }
+
+    .mob-hero {
+      background:
+        radial-gradient(circle at top right, #69401d, transparent 45%),
+        linear-gradient(135deg, #24150f, #452b19);
+      color: white;
+      text-align: center;
+      padding: 85px 20px 75px;
+    }
+
+    .mob-label {
+      color: var(--gold);
+      font-weight: bold;
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+
+    .mob-hero h1 {
+      font-size: clamp(45px, 8vw, 76px);
+      line-height: 1.1;
+      margin: 12px 0 0;
+      color: var(--gold);
+      letter-spacing: 3px;
+    }
+
+    .mob-hero h2 {
+      font-size: clamp(19px, 3vw, 27px);
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    .mob-tagline {
+      color: var(--gold);
+      font-weight: bold;
+      font-size: 17px;
+      margin-bottom: 18px;
+    }
+
+    .mob-intro {
+      max-width: 650px;
+      margin: auto;
+      color: #eee1d2;
+      font-size: 16px;
+    }
+
+    .mob-buttons {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .mob-button {
+      padding: 13px 23px;
+      border-radius: 30px;
+      font-weight: bold;
+      display: inline-block;
+      transition: .2s;
+    }
+
+    .mob-button:hover {
+      transform: translateY(-3px);
+    }
+
+    .mob-whatsapp {
+      background: #25d366;
+      color: #102418;
+    }
+
+    .mob-call {
+      background: var(--gold);
+      color: var(--brown);
+    }
+
+    .mob-services {
+      padding: 65px 7%;
+      text-align: center;
+    }
+
+    .mob-section-label {
+      color: #a47724;
+      font-weight: bold;
+      letter-spacing: 2px;
+      font-size: 12px;
+    }
+
+    .mob-services h2,
+    .mob-how h2,
+    .mob-contact h2 {
+      font-size: 32px;
+      margin: 8px 0 12px;
+      color: var(--brown);
+    }
+
+    .mob-subtitle {
+      color: var(--muted);
+      margin-bottom: 35px;
+    }
+
+    .mob-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 1050px;
+      margin: auto;
+    }
+
+    .mob-card {
+      background: white;
+      padding: 30px 22px;
+      border-radius: 16px;
+      border: 1px solid #ead9b5;
+      box-shadow: 0 8px 25px rgba(36,21,15,.07);
+      transition: .25s;
+    }
+
+    .mob-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 30px rgba(36,21,15,.12);
+    }
+
+    .mob-icon {
+      font-size: 39px;
+      margin-bottom: 12px;
+    }
+
+    .mob-card h3 {
+      color: var(--brown);
+      margin-bottom: 10px;
+      font-size: 19px;
+    }
+
+    .mob-card p {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .mob-card a {
+      display: inline-block;
+      color: #79551a;
+      font-weight: bold;
+      border-bottom: 2px solid var(--gold);
+      padding-bottom: 3px;
+    }
+
+    .mob-how {
+      background: #f0e7d5;
+      padding: 60px 7%;
+      text-align: center;
+    }
+
+    .mob-steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      max-width: 900px;
+      margin: 35px auto 0;
+    }
+
+    .mob-step {
+      padding: 20px;
+    }
+
+    .mob-number {
+      background: var(--brown);
+      color: var(--gold);
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      margin: auto auto 14px;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .mob-step h3 {
+      color: var(--brown);
+      margin-bottom: 8px;
+    }
+
+    .mob-step p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .mob-contact {
+      background: var(--brown);
+      color: white;
+      text-align: center;
+      padding: 65px 20px;
+    }
+
+    .mob-contact h2 {
+      color: var(--gold);
+    }
+
+    .mob-contact p {
+      color: #eee1d2;
+      margin-bottom: 12px;
+    }
+
+    .mob-contact .mob-buttons {
+      margin-top: 25px;
+    }
+
+    .mob-footer {
+      background: #170d09;
+      color: #d7c7b5;
+      text-align: center;
+      padding: 28px 15px;
+      font-size: 13px;
+    }
+
+    .mob-footer strong {
+      color: var(--gold);
+    }
+
+    .mob-footer a {
+      color: var(--gold);
+      text-decoration: underline;
+    }
+
+    .mob-footer p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 750px) {
+      .mob-grid,
+      .mob-steps {
+        grid-template-columns: 1fr;
+      }
+
+      .mob-header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .mob-hero {
+        padding: 65px 18px;
+      }
+
+      .mob-services h2,
+      .mob-how h2,
+      .mob-contact h2 {
+        font-size: 27px;
+      }
+    }
+  </style>
 </head>
+
 <body>
 
-<header class="topbar" style="background:#321d0e">
-  <div class="brand">OMAR <span style="color:#f5c65e">MOBILITY & DELIVERY</span></div>
-  <a class="top-contact" href="https://wa.me/254797956928">WhatsApp: 0797956928</a>
+<header class="mob-header">
+  <div class="mob-brand">
+    OMAR <span>MOBILITY & DELIVERY</span>
+  </div>
+  <a href="https://wa.me/254797956928">
+    WhatsApp: 0797956928
+  </a>
 </header>
 
 <main>
-  <section class="omar-section">
-    <div class="omar-content">
-      <p class="omar-label">WELCOME TO OMAR</p>
-      <h2>OMAR</h2>
-      <h3>MOBILITY & DELIVERY</h3>
-      <p class="omar-tagline">Your Ride. Your Delivery. Our Priority.</p>
 
-      <p class="omar-intro">
-        Wherever you need to go, or whatever you need delivered,
-        we're ready to help. Enjoy convenient motorbike transport,
-        reliable deliveries and helpful errands.
-      </p>
+  <section class="mob-hero">
+    <p class="mob-label">WELCOME TO OMAR</p>
 
-      <div class="omar-services">
-        <div>
-          <span>🏍️</span>
-          <h4>Passenger Transport</h4>
-          <p>Convenient motorbike rides to your destination.</p>
-        </div>
-        <div>
-          <span>📦</span>
-          <h4>Parcel & Goods Delivery</h4>
-          <p>Fast and careful delivery of your items.</p>
-        </div>
-        <div>
-          <span>🛒</span>
-          <h4>Shopping & Errands</h4>
-          <p>Need something picked up? Let Omar handle it.</p>
-        </div>
-      </div>
+    <h1>OMAR</h1>
+    <h2>MOBILITY & DELIVERY</h2>
 
-      <p class="omar-promise">FAST • SAFE • RELIABLE</p>
+    <p class="mob-tagline">
+      Your Ride. Your Delivery. Our Priority.
+    </p>
 
-      <div class="omar-buttons">
-        <a class="omar-whatsapp"
-           href="https://wa.me/254797956928?text=Hello%20Omar%2C%20I%20need%20your%20services."
-           target="_blank" rel="noopener">
-          WhatsApp: 0797956928
-        </a>
-        <a class="omar-call" href="tel:0182097513">
-          Call: 0182097513
-        </a>
-      </div>
+    <p class="mob-intro">
+      Wherever you need to go, or whatever you need delivered,
+      we're ready to help. Enjoy convenient motorbike transport,
+      reliable deliveries and helpful errands.
+    </p>
+
+    <div class="mob-buttons">
+      <a class="mob-button mob-whatsapp"
+         href="https://wa.me/254797956928?text=Hello%20Omar%2C%20I%20would%20like%20to%20book%20a%20service."
+         target="_blank" rel="noopener">
+        Chat on WhatsApp
+      </a>
+
+      <a class="mob-button mob-call" href="tel:0182097513">
+        Call: 0182097513
+      </a>
     </div>
   </section>
 
-  <section class="section" style="text-align:center">
-    <h2>Need a ride or delivery?</h2>
-    <p>Contact Omar today. We're ready to serve you!</p>
-    <a class="btn primary" href="https://wa.me/254797956928">
-      Chat with Omar on WhatsApp
-    </a>
+  <section class="mob-services">
+    <p class="mob-section-label">WHAT WE DO</p>
+    <h2>Our Services</h2>
+
+    <p class="mob-subtitle">
+      Reliable mobility and delivery solutions when you need them.
+    </p>
+
+    <div class="mob-grid">
+
+      <div class="mob-card">
+        <div class="mob-icon">🏍️</div>
+        <h3>Passenger Transport</h3>
+        <p>
+          Need a ride? Get convenient motorbike transport
+          to your chosen destination.
+        </p>
+        <a href="https://wa.me/254797956928?text=Hello%20Omar%2C%20I%20need%20a%20passenger%20ride."
+           target="_blank" rel="noopener">
+          Request a Ride →
+        </a>
+      </div>
+
+      <div class="mob-card">
+        <div class="mob-icon">📦</div>
+        <h3>Parcel & Goods Delivery</h3>
+        <p>
+          Have something to send? Request careful and
+          convenient delivery of your items.
+        </p>
+        <a href="https://wa.me/254797956928?text=Hello%20Omar%2C%20I%20need%20a%20parcel%20or%20goods%20delivery."
+           target="_blank" rel="noopener">
+          Send a Parcel →
+        </a>
+      </div>
+
+      <div class="mob-card">
+        <div class="mob-icon">🛒</div>
+        <h3>Shopping & Errands</h3>
+        <p>
+          Need something collected or purchased?
+          Let us help you with your errands.
+        </p>
+        <a href="https://wa.me/254797956928?text=Hello%20Omar%2C%20I%20need%20help%20with%20shopping%20or%20an%20errand."
+           target="_blank" rel="noopener">
+          Request an Errand →
+        </a>
+      </div>
+
+    </div>
   </section>
+
+  <section class="mob-how">
+    <p class="mob-section-label">SIMPLE & CONVENIENT</p>
+    <h2>How It Works</h2>
+
+    <div class="mob-steps">
+
+      <div class="mob-step">
+        <div class="mob-number">1</div>
+        <h3>Contact Omar</h3>
+        <p>Send us a WhatsApp message or give us a call.</p>
+      </div>
+
+      <div class="mob-step">
+        <div class="mob-number">2</div>
+        <h3>Share Your Details</h3>
+        <p>Tell us your destination, pickup point or delivery requirements.</p>
+      </div>
+
+      <div class="mob-step">
+        <div class="mob-number">3</div>
+        <h3>Confirm Your Request</h3>
+        <p>We'll discuss the arrangements and confirm the service with you.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="mob-contact">
+    <p class="mob-section-label">WE'RE READY TO HELP</p>
+    <h2>Need a Ride or Delivery?</h2>
+
+    <p>Get in touch with Omar today.</p>
+    <p>Fast • Safe • Reliable</p>
+
+    <div class="mob-buttons">
+      <a class="mob-button mob-whatsapp"
+         href="https://wa.me/254797956928"
+         target="_blank" rel="noopener">
+        WhatsApp: 0797956928
+      </a>
+
+      <a class="mob-button mob-call" href="tel:0182097513">
+        Call: 0182097513
+      </a>
+    </div>
+  </section>
+
 </main>
 
-<footer>
+<footer class="mob-footer">
   <strong>OMAR MOBILITY & DELIVERY</strong>
   <p>Your Ride. Your Delivery. Our Priority.</p>
-  <small>Powered by Eastside Cyber Solutions</small>
-  <p><a href="index.html" style="color:#f5c65e">← Back to Eastside Cyber Solutions</a></p>
+  <p>Powered by OMAR Internet Services</p>
+  <p>
+    <a href="index.html">← Back to OMAR Internet Services</a>
+  </p>
+  <p>© 2026 OMAR. All rights reserved.</p>
 </footer>
 
 </body>
